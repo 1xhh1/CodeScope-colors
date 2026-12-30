@@ -5,7 +5,7 @@
   "id": "lh.codescope",
   "name": "%plugin.name%",
   "description": "%plugin.description%",
-  "version": "1.4.1",
+  "version": "1.5.1",
   "winc": ">=0.4.0",
   "platforms": [
     "windows"
@@ -14,9 +14,7 @@
     {
       "kind": "process",
       "command": "${plugin:dir}/codescope.exe",
-      "args": [
-        "--editor-colors"
-      ]
+      "args": ["--editor-colors"]
     },
     {
       "kind": "file",
@@ -27,10 +25,7 @@
     "command": {
       "windows": "${plugin:dir}/codescope.exe --editor-colors"
     },
-    "documents": [
-      "c",
-      "cpp"
-    ]
+    "documents": ["c", "cpp"]
   },
   "contributes": {
     "pages": [
